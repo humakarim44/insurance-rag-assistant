@@ -1,0 +1,21 @@
+{"question": "What is the waiting period for pre-existing conditions on the health plan?", "expected_source": "health_policy.md", "expected_keywords": ["12 months"], "answerable": true}
+{"question": "How long do I have to wait before maternity is covered?", "expected_source": "health_policy.md", "expected_keywords": ["9 months"], "answerable": true}
+{"question": "What is the daily ICU limit on the Family Care Plan?", "expected_source": "health_policy.md", "expected_keywords": ["40,000"], "answerable": true}
+{"question": "Do I pay anything when I use an out-of-network hospital?", "expected_source": "health_policy.md", "expected_keywords": ["10%"], "answerable": true}
+{"question": "Is IVF covered by the health insurance?", "expected_source": "health_policy.md", "expected_keywords": ["not"], "answerable": true}
+{"question": "How far in advance do I need pre-authorisation for a planned hospital admission?", "expected_source": "health_policy.md", "expected_keywords": ["48 hours"], "answerable": true}
+{"question": "Can I cancel my health policy and get a full refund?", "expected_source": "health_policy.md", "expected_keywords": ["14 days"], "answerable": true}
+{"question": "What is the compulsory deductible on a car insurance claim?", "expected_source": "motor_policy.md", "expected_keywords": ["5,000"], "answerable": true}
+{"question": "How much no-claim bonus do I get after three claim-free years?", "expected_source": "motor_policy.md", "expected_keywords": ["30%"], "answerable": true}
+{"question": "My car was stolen. How quickly do I need to file a police report?", "expected_source": "motor_policy.md", "expected_keywords": ["24 hours"], "answerable": true}
+{"question": "Is flood damage to my car covered?", "expected_source": "motor_policy.md", "expected_keywords": ["flood"], "answerable": true}
+{"question": "What depreciation applies to parts on a two-year-old car?", "expected_source": "motor_policy.md", "expected_keywords": ["10%"], "answerable": true}
+{"question": "Do I need a tracker for an expensive car?", "expected_source": "motor_policy.md", "expected_keywords": ["5,000,000"], "answerable": true}
+{"question": "What is the emergency medical cover limit on the travel policy?", "expected_source": "travel_policy.md", "expected_keywords": ["50,000"], "answerable": true}
+{"question": "Is skydiving covered when I travel?", "expected_source": "travel_policy.md", "expected_keywords": ["not"], "answerable": true}
+{"question": "What do I get if my baggage is delayed?", "expected_source": "travel_policy.md", "expected_keywords": ["100"], "answerable": true}
+{"question": "Does the travel policy meet the Schengen visa requirement?", "expected_source": "travel_policy.md", "expected_keywords": ["30,000"], "answerable": true}
+{"question": "Within how many days must I submit a travel claim after returning?", "expected_source": "travel_policy.md", "expected_keywords": ["30 days"], "answerable": true}
+{"question": "Does Crescent Shield offer life insurance?", "expected_source": null, "expected_keywords": [], "answerable": false}
+{"question": "What is the premium for the motor policy for a Honda Civic?", "expected_source": null, "expected_keywords": [], "answerable": false}
+{"question": "Who won the cricket world cup?", "expected_source": null, "expected_keywords": [], "answerable": false}
